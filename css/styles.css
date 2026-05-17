@@ -1,0 +1,159 @@
+* {
+    box-sizing: border-box;
+    list-style: none;
+}
+
+.header-logo {
+    color: yellow;
+    padding: 10px;
+}
+
+.header-menu {
+    color: yellow;
+    /* gap: 25px; */
+    justify-content: flex-end;
+}
+
+.container {
+    width: 100%;
+    /* max-width: 1200px; */
+    display: flex;
+    padding: 0 40px;
+}
+
+.header-menu {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 10px;
+    padding: 10px;
+}
+
+.header-container {
+    display: flex;
+    /* flex-direction: row; */
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.services {
+    text-align: center;
+    width: 100%;
+    text-transform: uppercase;
+    padding: 0 0 0 40px;
+}
+
+.main-list-services {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: center;
+    /* gap: 30px;
+    padding: 0;
+    width: 100%; */
+}
+
+.main-list-services-item {
+    display: flex;
+    /* justify-content: center; */
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    justify-content: flex-start;
+}
+
+.main-list-services-item-text {
+    text-align: center;
+    max-width: 75%;
+}
+
+/* AI help початок*/
+.main-list-services-item div {
+    width: 70px;
+    /* Однаковий діаметр кола */
+    height: 70px;
+    /* Однакова висота для ідеального кола */
+    border-radius: 50%;
+    border-color: #ffcc00;
+    border-style: solid;
+
+    display: flex;
+    /* Центрує іконку всередині кола */
+    align-items: center;
+    /* Центрування по вертикалі */
+    justify-content: center;
+    /* Центрування по горизонталі */
+
+    margin-bottom: 20px;
+    /* Відступ від кола до заголовка h4 */
+}
+
+/* Якщо іконка всередині занадто велика, можна обмежити її розмір */
+.main-list-services-item div img {
+    width: 40px;
+    /* Розмір самої іконки всередині кола */
+    height: auto;
+}
+
+/* AI help кінець*/
+
+.contact-us {
+    background: #222222;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 40px;
+}
+
+.contact-us-h2 {
+    color: white;
+    text-align: center;
+    width: 100%;
+    text-transform: uppercase;
+    padding: 0 0 0 40px;
+    text-transform: uppercase;
+}
+
+.contact-us-fieldset {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: center;
+    border: none;
+    width: 100%;
+    gap: 30px;
+    padding: 0;
+    margin: 0 0 30px 0;
+    /* Відступ знизу до кнопки */
+}
+
+.contact-us-fieldset-contacts {
+    display: flex;
+    flex-direction: column;
+    border: none;
+}
+
+.form-label-message {
+    height: 100%;
+    display: flex;
+    align-items: stretch;
+}
+
+.contact-us-button {
+    display: flex;
+    background-color: #fed136;
+    color: white;
+    justify-content: center;
+    /* width: 100%; */
+}
+
+.contact-us-container-button {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+
+}
